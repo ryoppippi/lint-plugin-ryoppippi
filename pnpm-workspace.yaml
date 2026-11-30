@@ -5,7 +5,7 @@ catalog:
   "@types/node": ^26.6.11
   "@typescript-eslint/parser": ^8.74.0
   "@typescript-eslint/typescript-estree": ^8.74.0
-  eslint: ^10.15.0
+  eslint: ^10.16.0
   eslint-vitest-rule-tester: ^3.2.0
   fs-fixture: ^2.16.2
   oxlint: 1.95.0
